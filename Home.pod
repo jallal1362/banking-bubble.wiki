@@ -1,0 +1,17 @@
+Welcome to the banking-bubble wiki!def bubble_sort_bankers(arr):
+    n = len(arr)
+    for i in range(n):
+        for j in range(0, n-i-1):
+            # بررسی دو عنصر مجاور
+            if arr[j] > arr[j+1]:
+                # جابه‌جایی دو عنصر
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+            # بررسی دو عنصر مجاور دیگر
+            if j > 0 and arr[j-1] > arr[j]:
+                # جابه‌جایی دو عنصر
+                arr[j-1], arr[j] = arr[j], arr[j-1]
+
+# مثال استفاده از تابع
+arr = [64, 34, 25, 12, 22, 11, 90]
+bubble_sort_bankers(arr)
+print("آرایه مرتب شده:", arr)
